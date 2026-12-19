@@ -1,9 +1,10 @@
 cff-version: 1.2.0
 message: "Please cite this formalization if you use it."
-title: "Lean 4 Formalization of a Correction to Exoo’s 450-Vertex Construction for the Erdős–Gyárfás Conjecture"
+title: "Lean 4 Formalization of a Correction to Exoo's 450-Vertex Construction for the Erdős–Gyárfás Conjecture"
 version: "2.0.0"
 license: "Apache-2.0"
 repository-code: "https://github.com/innov8ion/small-graphs-power-cycles"
+doi: 10.5281/zenodo.25421253
 authors:
   - family-names: "Goldstick"
     given-names: "David I."

@@ -1,5 +1,7 @@
 # A Correction to Exoo’s 450-Vertex Construction for the Erdős–Gyárfás Conjecture
 
+[Palomar Registry](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000172) · [Zenodo archive (all versions)](https://doi.org/10.5281/zenodo.25421253)
+
 This Lean 4 project formalizes selected results from
 [Daniel Garcia’s paper](https://arxiv.org/abs/2609.04686v1).
 The correction in Section 4 compares two ways to connect the same thirty
